@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Orientation Day Meetup",
+    "category": "Social",
+    "date": "2026-10-20",
+    "location": "Main Lawn",
+    "seats": 200,
+    "organizer": "Student Society",
+    "email": "society@example.edu",
+    "description": "Welcome event for new students.",
+    "poster": null
+  },
+  {
+    "id": 2,
+    "title": "Git and GitHub Workshop",
+    "category": "Workshop",
+    "date": "2027-01-12",
+    "location": "Lab 2",
+    "seats": 40,
+    "organizer": "Student Society",
+    "email": "society@example.edu",
+    "description": "Learn Git and GitHub basics.",
+    "poster": null
+  },
+  {
+    "id": 3,
+    "title": "Web Development Talk",
+    "category": "Talk",
+    "date": "2027-01-26",
+    "location": "Auditorium",
+    "seats": 120,
+    "organizer": "Student Society",
+    "email": "society@example.edu",
+    "description": "Explore web development careers.",
+    "poster": null
+  }
+]
