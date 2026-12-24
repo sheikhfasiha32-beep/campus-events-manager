@@ -1,0 +1,75 @@
+
+[
+    {
+        "id": 1,
+        "title": "Orientation Day Meetup",
+        "category": "Social",
+        "date": "2026-10-20",
+        "location": "Main Lawn",
+        "seats": 200,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "Welcome event for new students.",
+        "poster": null
+    },
+    {
+        "id": 2,
+        "title": "Git and GitHub Workshop",
+        "category": "Workshop",
+        "date": "2026-11-05",
+        "location": "Lab 2",
+        "seats": 40,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "Learn Git and GitHub basics.",
+        "poster": null
+    },
+    {
+        "id": 3,
+        "title": "HTML and CSS Bootcamp",
+        "category": "Workshop",
+        "date": "2027-01-12",
+        "location": "Lab 2",
+        "seats": 40,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "Practice frontend web development.",
+        "poster": null
+    },
+    {
+        "id": 4,
+        "title": "Careers in Web Development",
+        "category": "Talk",
+        "date": "2027-01-26",
+        "location": "Auditorium",
+        "seats": 120,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "Explore careers in web development.",
+        "poster": null
+    },
+    {
+        "id": 5,
+        "title": "Hack the Campus",
+        "category": "Competition",
+        "date": "2027-02-13",
+        "location": "Main Library Hall",
+        "seats": 60,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "A campus-wide coding competition.",
+        "poster": null
+    },
+    {
+        "id": 6,
+        "title": "Portfolio Showdown",
+        "category": "Competition",
+        "date": "2027-02-27",
+        "location": "Lab 3",
+        "seats": 50,
+        "organizer": "Student Society",
+        "email": "society@example.edu",
+        "description": "Showcase your creative portfolio.",
+        "poster": null
+    }
+]
